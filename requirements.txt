@@ -1,20 +1,20 @@
 # Azure AI & Identity
-azure-ai-projects==2.11.0
+azure-ai-projects==2.12.0
 azure-identity==1.27.1
 azure-search-documents==12.1.0
 
 # Microsoft Agent Framework (MAF)
 # Install only the integrations used by the course, not the umbrella package.
-agent-framework-core==1.26.0
-agent-framework-foundry==1.16.2
-agent-framework-openai==1.18.2
+agent-framework-core==1.28.0
+agent-framework-foundry==2.0.0
+agent-framework-openai==1.19.0
 agent-framework-orchestrations==1.4.2
 
 # Model Context Protocol (latest SDK 2.x; the Chainlit UI demo has isolated 1.x requirements)
 mcp[cli]==2.3.0
 
 # OpenAI - Responses API requires >=1.108.1
-openai>=1.108.1
+openai>=3.69.1
 
 # Data & Utilities
 httpx
